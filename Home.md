@@ -1,4 +1,11 @@
-Welcome to the Evaluation-of-PI-Controller-Queue-Management-Algorithm-using-ns-3 wiki!
+# Welcome to the Evaluation-of-PI-Controller-Queue-Management-Algorithm-using-ns-3 wiki!
+
+
+***
+
+# Weekly progress
+
+***
 
 # Week 1 ( 12 Mar - 17 Mar )
  * Completed the setting up of Github repository for this project.
